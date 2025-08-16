@@ -16,6 +16,8 @@
  </p>
 </p>
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/niledatabase/nile-mcp-server)](https://archestra.ai/mcp-catalog/niledatabase__nile-mcp-server)
+
 [![smithery badge](https://smithery.ai/badge/@niledatabase/nile-mcp-server)](https://smithery.ai/server/@niledatabase/nile-mcp-server)
 
 A Model Context Protocol (MCP) server implementation for Nile database platform. This server allows LLM applications to interact with Nile platform through a standardized interface.
